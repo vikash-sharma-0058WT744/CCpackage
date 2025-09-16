@@ -7,6 +7,7 @@ import com.wm.util.Values;
 import com.wm.app.b2b.server.Service;
 import com.wm.app.b2b.server.ServiceException;
 // --- <<IS-START-IMPORTS>> ---
+import com.softwareag.is.log.Log;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 // --- <<IS-END-IMPORTS>> ---
@@ -60,7 +61,10 @@ public final class CCpackage
 	    //    message = (String) cursor.getValue();
 	   // }
 	    
-	  java.util.logging.Logger.getLogger("logging from JavaService", stringData);
+	   java.util.logging.Logger.getLogger("logging from JavaService", stringData);
+	   Logger logger= LogManager.getLogger("logging from JavaService");
+	   logger.info("Logging the data using logger");
+	 
 	   // logger.info("Logging from WebMethods Java Service: {}", message);
 	
 	    //cursor.destroy();
